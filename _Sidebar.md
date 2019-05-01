@@ -1,7 +1,7 @@
-### General guides
+### General
 * [**Introduction**](Introduction)
 * [**Installing the mod**](Installing-the-mod)
-### Mod tutorial
+### Basic
 * [**Using the editor**](Using-the-editor)
 * [**Using the clipboard**](Using-the-clipboard)
 ### Advanced
