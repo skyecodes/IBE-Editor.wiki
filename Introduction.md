@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome ! If you are here, you may want to know a bit more about this mod.
 
 This mod was originally created in early 2017, for Minecraft 1.11. It's only purpose was to edit an item, nothing more. Then, in 2018, I updated the mod for both MC 1.11 and MC 1.12, with a major visual update. Now, in 2019, I decided to develop this mod again, but this time, I rewrote everything from scratch. It uses my own GUI rendering library called GUAPI that is shipped with the mod.
