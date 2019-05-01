@@ -1,4 +1,3 @@
-* [**Home**](home)
 ### General guides
 * [**Introduction**](Introduction)
 * [**Installing the mod**](Installing-the-mod)
