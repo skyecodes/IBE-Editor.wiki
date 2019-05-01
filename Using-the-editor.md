@@ -53,4 +53,4 @@ Some properties, like item name, can be formatted with colors, bold, underlined 
 
 [**For more information about the different color and formatting codes, see this page.**](https://minecraft.gamepedia.com/Formatting_codes)
 
-## [You can learn how to use the clipboard by clicking here.](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)
+## [Next : using the clipboard](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)
