@@ -1,0 +1,1 @@
+_Having an issue with the mod ? [**Click here to open a new issue.**](https://github.com/Franckyi/IBE-Editor/issues)_
