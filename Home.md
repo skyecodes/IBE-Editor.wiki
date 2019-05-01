@@ -10,3 +10,6 @@
 ## Mod tutorial
 * ### [Using the editor](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-editor)
 * ### [Using the clipboard](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)
+
+## Advanced
+* ### [Configuration](https://github.com/Franckyi/IBE-Editor/wiki/Configuration)
