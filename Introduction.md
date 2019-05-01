@@ -26,4 +26,4 @@ This mod is primarily aimed at server admins and map makers. It allows you to ed
 - Copy an item from your inventory to a mob inventory (for example, a zombie sword / armor)
 - Copy a customized mob into a mob spawner
 
-## [You can install the mod by clicking here.](https://github.com/Franckyi/IBE-Editor/wiki/Installing-the-mod)
+## [Next : installing the mod](https://github.com/Franckyi/IBE-Editor/wiki/Installing-the-mod)
