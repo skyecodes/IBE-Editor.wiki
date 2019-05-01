@@ -7,5 +7,5 @@
 ### Advanced
 * [**Configuration**](Configuration)
 ### External links
-* [**Forge website**](https://files.minecraftforge.net/)
 * [**CurseForge project**](https://minecraft.curseforge.com/projects/ibe-editor)
+* [**Forge website**](https://files.minecraftforge.net/)
