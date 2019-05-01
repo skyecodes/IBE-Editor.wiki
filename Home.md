@@ -3,13 +3,13 @@
 ## Important note : this wiki only applies for the 1.13 version of IBE Editor !
 ## The wiki is currently being written.
 
-## General guides
-* ### [Introduction](https://github.com/Franckyi/IBE-Editor/wiki/Introduction)
-* ### [Installing the mod](https://github.com/Franckyi/IBE-Editor/wiki/Installing-the-mod)
+###  General guides
+* [**Introduction**](https://github.com/Franckyi/IBE-Editor/wiki/Introduction)
+* [**Installing the mod**](https://github.com/Franckyi/IBE-Editor/wiki/Installing-the-mod)
 
-## Mod tutorial
-* ### [Using the editor](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-editor)
-* ### [Using the clipboard](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)
+###  Mod tutorial
+* [**Using the editor**](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-editor)
+* [**Using the clipboard**](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)
 
-## Advanced
-* ### [Configuration](https://github.com/Franckyi/IBE-Editor/wiki/Configuration)
+###  Advanced
+* [**Configuration**](https://github.com/Franckyi/IBE-Editor/wiki/Configuration)
