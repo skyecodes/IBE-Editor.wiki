@@ -52,3 +52,5 @@ Most properties display a _Reset to default_ button on the right. It means that 
 Some properties, like item name, can be formatted with colors, bold, underlined text, etc. When pressing this button, it will append the format character **§** to the text field. Depending on your configuration, it will append the character at the cursor position or at the end of the field ([see Configuration, appendFormatCharAtCursor](https://github.com/Franckyi/IBE-Editor/wiki/Configuration#appendformatcharatcursor)). Then, you can add whatever you want after this character to apply text formatting. 
 
 [**For more information about the different color and formatting codes, see this page.**](https://minecraft.gamepedia.com/Formatting_codes)
+
+## [You can learn how to use the clipboard by clicking here.](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)
