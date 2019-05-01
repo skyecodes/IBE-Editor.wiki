@@ -13,3 +13,7 @@
 
 ###  Advanced
 * [**Configuration**](https://github.com/Franckyi/IBE-Editor/wiki/Configuration)
+
+### External links
+* [**CurseForge project**](https://minecraft.curseforge.com/projects/ibe-editor)
+* [**Forge website**](https://files.minecraftforge.net/)
