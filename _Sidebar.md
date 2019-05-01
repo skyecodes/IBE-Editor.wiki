@@ -4,7 +4,7 @@
 ### Mod tutorial
 * [**Using the editor**](Using-the-editor)
 * [**Using the clipboard**](Using-the-clipboard)
-### Advances
+### Advanced
 * [**Configuration**](Configuration)
 ### External links
 * [**Forge website**](https://files.minecraftforge.net/)
