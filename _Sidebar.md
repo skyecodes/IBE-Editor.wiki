@@ -2,10 +2,10 @@
 ### General guides
 * [**Introduction**](Introduction)
 * [**Installing the mod**](Installing-the-mod)
-### General guides
+### Mod tutorial
 * [**Using the editor**](Using-the-editor)
 * [**Using the clipboard**](Using-the-clipboard)
-### General guides
+### Advances
 * [**Configuration**](Configuration)
 ### External links
 * [**Forge website**](https://files.minecraftforge.net/)
