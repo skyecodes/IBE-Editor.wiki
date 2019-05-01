@@ -1,7 +1,6 @@
 # Welcome to the IBE-Editor wiki !
 
-## Important note : this wiki only applies for the 1.13 version of IBE Editor !
-## The wiki is currently being written.
+### Important note : this wiki only applies for the 1.13 version of IBE Editor !
 
 ###  General
 * [**Introduction**](https://github.com/Franckyi/IBE-Editor/wiki/Introduction)
