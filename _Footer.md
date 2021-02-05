@@ -1,1 +1,1 @@
-Having an issue with the mod ? [**Click here to open a new issue.**](https://github.com/Franckyi/IBE-Editor/issues/new)
+Do you have a suggestion ? Do you have an issue with the mod ? [**Click here to open a new issue.**](https://github.com/Franckyi/IBE-Editor/issues/new)
