@@ -1,6 +1,6 @@
 # Version 2.0.0 and later
 
-The `version` configuration is only used internally. It is used to update the configuration file whenever some configuration parameters have changed between mod versions. **DO NOT MODIFY IT!**
+Note: the `version` configuration is only used internally. It is used to update the configuration file whenever some configuration parameters have changed between mod versions. **DO NOT MODIFY IT!**
 
 ## Client configuration (`ibeeditor-client.json`)
 
