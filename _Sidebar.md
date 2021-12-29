@@ -1,7 +1,12 @@
+## Updated pages (2.0.0+)
+### General
+* [**Configuration**](Configuration)
+---
+## Outdated pages (<2.0.0)
 ### General
 * [**Introduction**](Introduction)
 * [**Installing the mod**](Installing-the-mod)
-* [**Configuration**](Configuration)
+* [**Configuration**](Configuration-old)
 ### Basic
 * [**Using the editor**](Using-the-editor)
 * [**Using the clipboard**](Using-the-clipboard)

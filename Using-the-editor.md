@@ -31,7 +31,7 @@ After entering the command,
 ### Presentation
 After opening the editor, you will have this kind of screen, depending on what you wanted to edit [(see _Item Editor_ image)](https://minecraft.curseforge.com/projects/ibe-editor/images).
 
-The editor is divided in two parts : the left part, with the categories, and the right part, with the properties for each category. You can switch category by clicking on the corresponding category name in the left column.
+The editor is divided in two parts: the left part, with the categories, and the right part, with the properties for each category. You can switch category by clicking on the corresponding category name in the left column.
 * Clicking on the _Done_ button will apply changes and close the editor.
 * Clicking on the _Cancel_ button will close the editor **without applying the changes**.
 * Clicking on the _Apply_ button will apply changes and keep the editor open.
@@ -53,4 +53,4 @@ Some properties, like item name, can be formatted with colors, bold, underlined 
 
 [**For more information about the different color and formatting codes, see this page.**](https://minecraft.gamepedia.com/Formatting_codes)
 
-## [Next : using the clipboard](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)
+## [Next: using the clipboard](https://github.com/Franckyi/IBE-Editor/wiki/Using-the-clipboard)

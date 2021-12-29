@@ -5,7 +5,7 @@ This mod was originally created in early 2017, for Minecraft 1.11. It's only pur
 This mod is primarily aimed at server admins and map makers. It allows you to edit anything on your item, your block or your entity, directly in the game using a simple user interface.
 
 ## Features
-**Item Editor :**
+**Item Editor:**
 - Name, Lore with formatting
 - Enchantments
 - Attribute Modifiers
@@ -13,16 +13,16 @@ This mod is primarily aimed at server admins and map makers. It allows you to ed
 - Can place on / Can destroy
 - Potion effects
 
-**Block Editor :**
+**Block Editor:**
 - Block state
 - Inventory
 - Lock code
 - Mob spawner
 
-**Entity Editor :**
+**Entity Editor:**
 - Name, invisibility, glowing...
 
-**_New in 1.13_ - IBE Clipboard :**
+**_New in 1.13_ - IBE Clipboard:**
 - Copy an item from your inventory to a mob inventory (for example, a zombie sword / armor)
 - Copy a customized mob into a mob spawner
 
