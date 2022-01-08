@@ -1,4 +1,5 @@
 IBE Editor is a Forge mod. **You must install Forge first.**
+
 ### [How to install Forge: click here](https://github.com/MinecraftForge/MinecraftForge#how-to-install-forge-for-players)
 
 ***

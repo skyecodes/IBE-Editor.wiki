@@ -1,18 +1,24 @@
 ## Updated pages (2.0.0+)
 ### General
+* [**Introduction**](Introduction)
+* [**Installing the mod**](Install)
 * [**Configuration**](Configuration)
 ---
 ## Outdated pages (<2.0.0)
 ### General
-* [**Introduction**](Introduction)
-* [**Installing the mod**](Installing-the-mod)
-* [**Configuration**](Configuration-old)
+
+* [**Introduction**](old/Introduction)
+* [**Installing the mod**](old/Installing-the-mod)
+* [**Configuration**](old/Configuration)
 ### Basic
-* [**Using the editor**](Using-the-editor)
-* [**Using the clipboard**](Using-the-clipboard)
+
+* [**Using the editor**](old/Using-the-editor)
+* [**Using the clipboard**](old/Using-the-clipboard)
 ### Advanced
-* [**Custom zombie equipment**](Custom-zombie-equipment)
-* [**Custom mob spawner**](Custom-mob-spawner)
+
+* [**Custom zombie equipment**](old/Custom-zombie-equipment)
+* [**Custom mob spawner**](old/Custom-mob-spawner)
 ### External links
-* [**CurseForge project**](https://minecraft.curseforge.com/projects/ibe-editor)
-* [**Forge website**](https://files.minecraftforge.net/)
+
+* [**IBE Editor on CurseForge**](https://minecraft.curseforge.com/projects/ibe-editor)
+* [**IBE Editor on Modrinth**](https://modrinth.com/mod/ibe-editor)

@@ -1,11 +1,19 @@
-Welcome ! If you are here, you may want to know a bit more about this mod.
+Welcome! If you are here, you may want to know a bit more about this mod.
 
-This mod was originally created in early 2017, for Minecraft 1.11. It's only purpose was to edit an item, nothing more. Then, in 2018, I updated the mod for both MC 1.11 and MC 1.12, with a major visual update. Now, in 2019, I decided to develop this mod again, but this time, I rewrote everything from scratch. It uses my own GUI rendering library called GUAPI that is shipped with the mod.
+This mod was originally created in early 2017, for Minecraft 1.11. It's only purpose was to edit an item, nothing more.
+Then, in 2018, I updated the mod for both MC 1.11 and MC 1.12, with a major visual update. In 2019, I decided to develop
+this mod again, but this time, I rewrote everything from scratch. It uses my own GUI rendering library called GUAPI that
+is shipped with the mod. In 2021, a big part of IBE Editor was rewritten to also support the Fabric mod loader. This new
+version is still in development, some features that were available on the old version still haven't been ported to the
+new version.
 
-This mod is primarily aimed at server admins and map makers. It allows you to edit anything on your item, your block or your entity, directly in the game using a simple user interface.
+This mod is primarily aimed at server admins and map makers. It allows you to edit anything on your item, your block or
+your entity, directly in the game using a simple user interface.
 
 ## Features
-**Item Editor:**
+
+### Item Editor
+
 - Name, Lore with formatting
 - Enchantments
 - Attribute Modifiers
@@ -13,17 +21,15 @@ This mod is primarily aimed at server admins and map makers. It allows you to ed
 - Can place on / Can destroy
 - Potion effects
 
-**Block Editor:**
-- Block state
-- Inventory
-- Lock code
-- Mob spawner
+### NBT Editor
 
-**Entity Editor:**
-- Name, invisibility, glowing...
+- Can edit items, block entities and entities
+- Add, remove, edit tags
+- Cut, copy, paste tags
 
-**_New in 1.13_ - IBE Clipboard:**
-- Copy an item from your inventory to a mob inventory (for example, a zombie sword / armor)
-- Copy a customized mob into a mob spawner
+### SNBT Editor
 
-## [Next : installing the mod](https://github.com/Franckyi/IBE-Editor/wiki/Installing-the-mod)
+- Can edit items, block entities and entities
+- Coming soon: text wrapping, formatting, syntax highlighting
+
+## [Next: Installing IBE Editor](Install)
