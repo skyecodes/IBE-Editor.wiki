@@ -20,10 +20,10 @@
 
 ### Outdated pages (before 2.0.0)
 
-* [**Introduction**](/old/Introduction)
-* [**Installing the mod**](/old/Installing-the-mod)
-* [**Configuration**](/old/Configuration)
-* [**Using the editor**](/old/Using-the-editor)
-* [**Using the clipboard**](/old/Using-the-clipboard)
-* [**Custom zombie equipment**](/old/Custom-zombie-equipment)
-* [**Custom mob spawner**](/old/Custom-mob-spawner)
+* [**Introduction**](Introduction-(old))
+* [**Installing the mod**](Installing-the-mod)
+* [**Configuration**](Configuration-(old))
+* [**Using the editor**](Using-the-editor)
+* [**Using the clipboard**](Using-the-clipboard)
+* [**Custom zombie equipment**](Custom-zombie-equipment)
+* [**Custom mob spawner**](Custom-mob-spawner)
