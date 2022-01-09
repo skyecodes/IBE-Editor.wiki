@@ -10,4 +10,4 @@ After installing Forge, [you can download IBE Editor from here](https://minecraf
 
 Put the downloaded JAR file in the `mods` folder of your Minecraft installation, and you're ready to play with the mod!
 
-## [Next : using the editor](Using-the-editor)
+## [Next : using the editor](Using-the-editor-(old))

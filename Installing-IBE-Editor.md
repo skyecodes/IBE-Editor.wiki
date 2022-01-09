@@ -8,9 +8,8 @@ process is slightly different.
 
 2. Download the latest version of IBE Editor that matches the Minecraft version and mod loader you are using.  
    Files are usually formatted this way: `IBEEditor-<minecraft_version>-<mod_version>-<mod_loader>`.  
-   So for example, if you use Minecraft 1.18.1 and the Fabric mod loader, you will be looking for the latest file that
-   looks like `IBEEditor-1.18.1-<mod_version>-fabric`.
-   - [Download IBE Editor on CurseForge](https://www.curseforge.com/minecraft/mc-mods/ibe-editor/files)
+   > For example, if you use Minecraft 1.18.1 and the Fabric mod loader, you will be looking for the latest file that looks like `IBEEditor-1.18.1-<mod_version>-fabric`.
+   - [Download IBE Editor on CurseForge](https://www.curseforge.com/minecraft/mc-mods/ibe-editor/files/all)
    - [Download IBE Editor on Modrinth](https://modrinth.com/mod/ibe-editor/versions)
    - [Download IBE Editor on GitHub](https://github.com/Franckyi/IBE-Editor/releases)
 
@@ -27,4 +26,4 @@ process is slightly different.
 
 4. You are done with the installation! You can start the game and the mod should be working.
 
-### *Next: Using the editor (coming soon)*
+### [Next: Using the Editor](Using-the-Editor)

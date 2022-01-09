@@ -35,4 +35,4 @@ your entity, directly in the game using a simple user interface.
 - Copy an item from your inventory to a mob inventory (for example, a zombie sword / armor)
 - Copy a customized mob into a mob spawner
 
-## [Next : installing the mod](Installing-the-mod)
+## [Next : installing the mod](Installing-the-mod-(old))
